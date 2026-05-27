@@ -1,0 +1,57 @@
+p { /* Selector de Elemento (Etiqueta) */
+    color: red;
+}
+
+h1{
+    color: blue;
+}
+
+.list { /* Selector de Clase (.clase) selector de clase en CSS consiste en un punto (.) seguido inmediatamente por el nombre de la clase asignada en tu HTML */
+    font-size: 20px;
+    width: 40%;
+}
+
+.list-title{
+    color: green;
+    background-color: yellow;
+}
+
+.list-item{
+    border-radius: 10px;
+    border: 2px solid black;
+    color: black;
+    background-color: lightgray;
+    margin: 10px 0 ;
+    padding: 10px;
+    box-shadow: 10px 10px 5px gray;
+}
+
+.Container__Texto{
+    background-color: lightgrey;
+    width: 50%;
+
+}
+
+.Title {
+    color: black;
+    text-align: left;
+    font-weight: lighter;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text {
+    color: black;
+    font-family: 'Montserrat', sans-serif; /* Fuente de texto */
+    font-size: 20px; /* Tamaño de texto */
+    font-weight: bold; /* Grosor de texto */
+    font-style: oblique; /* Estilo de texto */
+    text-align: right; /* Alineación de texto */
+    text-decoration: underline; /* Decoración de texto */
+    line-height: 2; /* Altura de línea */
+    letter-spacing: 5px; /* Espaciado entre letras */
+    text-transform: uppercase; /* Transformación de texto a mayúsculas o minúsculas */
+    text-shadow: 1px 1px 2px gray; /* Sombra de texto */
+    word-wrap:normal; /* Controla el ajuste de palabras */
+    word-break: break-word; /* Controla el comportamiento de las palabras largas */
+}

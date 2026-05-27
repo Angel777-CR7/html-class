@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía HTML Básico</title>
+</head>
+<body>
+
+  <h1>Fundamentos de HTML</h1>
+  <p>Una guía completa de todos los conceptos cubiertos en el video.</p>
+
+  <hr>
+
+  <!-- 1. QUÉ ES HTML -->
+  <h2>1. ¿Qué es HTML?</h2>
+  <p>HTML significa <strong>HyperText Markup Language</strong>. No es un lenguaje de programación, sino un lenguaje de <em>marcado</em>: usa etiquetas para indicarle al navegador cómo mostrar el contenido.</p>
+  <p>Cada etiqueta tiene esta estructura:</p>
+  <pre>
+    &lt;etiqueta atributo="valor"&gt; contenido &lt;/etiqueta&gt;
+
+    Algunas etiquetas se cierran solas:
+    &lt;br&gt;   salto de línea
+    &lt;hr&gt;   línea horizontal
+    &lt;img&gt;  imagen
+  </pre>
+
+  <hr>
+
+  <!-- 2. ESTRUCTURA BASE -->
+  <h2>2. Estructura base de una página</h2>
+  <p>Todo documento HTML necesita estas partes mínimas:</p>
+  <pre>
+    &lt;!DOCTYPE html&gt;        -- declara que usamos HTML5
+    &lt;html lang="es"&gt;      -- raíz del documento
+      &lt;head&gt;               -- metadatos (no visible)
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Mi página&lt;/title&gt;
+      &lt;/head&gt;
+      &lt;body&gt;               -- todo lo visible va aquí
+        ...contenido...
+      &lt;/body&gt;
+    &lt;/html&gt;
+  </pre>
+
+  <hr>
+
+  <!-- 3. ENCABEZADOS -->
+  <h2>3. Encabezados</h2>
+  <p>Hay 6 niveles. El h1 es el más grande e importante, el h6 el más pequeño.</p>
+  <p>Regla: usa solo un h1 por página.</p>
+
+  <h1>Encabezado h1 — el más grande</h1>
+  <h2>Encabezado h2</h2>
+  <h3>Encabezado h3</h3>
+  <h4>Encabezado h4</h4>
+  <h5>Encabezado h5</h5>
+  <h6>Encabezado h6 — el más pequeño</h6>
+
+  <hr>
+
+  <!-- 4. PÁRRAFOS Y TEXTO -->
+  <h2>4. Párrafos y texto</h2>
+  <p>La etiqueta &lt;p&gt; crea párrafos con espacio automático arriba y abajo.</p>
+  <p>Dentro de un párrafo puedes usar etiquetas en línea:</p>
+
+  <p><strong>strong — negrita importante</strong></p>
+  <p><em>em — cursiva con énfasis</em></p>
+  <p><mark>mark — texto resaltado</mark></p>
+  <p><del>del — texto tachado</del></p>
+  <p><ins>ins — texto insertado/subrayado</ins></p>
+  <p>H<sub>2</sub>O — subíndice con &lt;sub&gt;</p>
+  <p>E=mc<sup>2</sup> — superíndice con &lt;sup&gt;</p>
+  <p>Línea uno.<br>Línea dos con &lt;br&gt; (salto de línea).</p>
+
+  <hr>
+
+  <!-- 5. LISTAS -->
+  <h2>5. Listas</h2>
+
+  <h3>Lista ordenada &lt;ol&gt; — con números</h3>
+  <ol>
+    <li>Abrir el editor de código</li>
+    <li>Crear el archivo index.html</li>
+    <li>Escribir la estructura base</li>
+    <li>Abrir en el navegador</li>
+  </ol>
+
+  <h3>Lista desordenada &lt;ul&gt; — con puntos</h3>
+  <ul>
+    <li>HTML — estructura</li>
+    <li>CSS — estilos visuales</li>
+    <li>JavaScript — interactividad</li>
+  </ul>
+
+  <h3>Lista de definición &lt;dl&gt;</h3>
+  <dl>
+    <dt><strong>HTML</strong></dt>
+    <dd>Lenguaje de marcado de hipertexto</dd>
+    <dt><strong>CSS</strong></dt>
+    <dd>Hojas de estilo en cascada</dd>
+  </dl>
+
+  <hr>
+
+  <!-- 6. ENLACES -->
+  <h2>6. Enlaces &lt;a&gt;</h2>
+  <p>El atributo <strong>href</strong> define el destino. Con <strong>target="_blank"</strong> abre en nueva pestaña.</p>
+
+  <p>Enlace externo: <a href="https://www.google.com" target="_blank">Ir a Google</a></p>
+  <p>Enlace interno: <a href="contacto.html">Ir a contacto</a></p>
+  <p>Enlace a sección: <a href="#formularios">Ir a formularios</a></p>
+  <p>Enlace de correo: <a href="mailto:hola@ejemplo.com">Enviar correo</a></p>
+  <p>Enlace de teléfono: <a href="tel:+521234567890">Llamar</a></p>
+
+  <hr>
+
+  <!-- 7. IMÁGENES -->
+  <h2>7. Imágenes &lt;img&gt;</h2>
+  <p>Es una etiqueta auto-cerrada. <strong>src</strong> es la ruta y <strong>alt</strong> es el texto alternativo (obligatorio).</p>
+
+  <img src="https://placehold.co/300x150" alt="Imagen de ejemplo" width="300" height="150">
+
+  <p>Tipos de rutas:</p>
+  <ul>
+    <li><strong>Absoluta:</strong> src="https://sitio.com/foto.jpg"</li>
+    <li><strong>Relativa misma carpeta:</strong> src="foto.jpg"</li>
+    <li><strong>Relativa subcarpeta:</strong> src="imagenes/foto.jpg"</li>
+    <li><strong>Relativa carpeta superior:</strong> src="../foto.jpg"</li>
+  </ul>
+
+  <hr>
+
+  <!-- 8. FORMULARIOS -->
+  <h2 id="formularios">8. Formularios &lt;form&gt;</h2>
+  <p>Sirven para recolectar datos del usuario. Cada campo tiene un <strong>name</strong> y un <strong>type</strong>.</p>
+
+  <form>
+
+    <label for="nombre">Nombre completo:</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre"><br><br>
+
+    <label for="email">Correo electrónico:</label><br>
+    <input type="email" id="email" name="email" placeholder="correo@ejemplo.com"><br><br>
+
+    <label for="password">Contraseña:</label><br>
+    <input type="password" id="password" name="password"><br><br>
+
+    <label for="edad">Edad:</label><br>
+    <input type="number" id="edad" name="edad" min="1" max="120"><br><br>
+
+    <label for="fecha">Fecha:</label><br>
+    <input type="date" id="fecha" name="fecha"><br><br>
+
+    <label for="pais">País:</label><br>
+    <select id="pais" name="pais">
+      <option value="mx">México</option>
+      <option value="ar">Argentina</option>
+      <option value="es">España</option>
+      <option value="co">Colombia</option>
+    </select><br><br>
+
+    <label for="mensaje">Mensaje:</label><br>
+    <textarea id="mensaje" name="mensaje" rows="4" cols="40" placeholder="Escribe aquí..."></textarea><br><br>
+
+    <fieldset>
+      <legend>Nivel de experiencia</legend>
+      <input type="radio" id="principiante" name="nivel" value="principiante">
+      <label for="principiante">Principiante</label><br>
+      <input type="radio" id="intermedio" name="nivel" value="intermedio">
+      <label for="intermedio">Intermedio</label><br>
+      <input type="radio" id="avanzado" name="nivel" value="avanzado">
+      <label for="avanzado">Avanzado</label>
+    </fieldset><br>
+
+    <input type="checkbox" id="terminos" name="terminos">
+    <label for="terminos">Acepto los términos y condiciones</label><br><br>
+
+    <button type="submit">Enviar formulario</button>
+    <button type="reset">Limpiar</button>
+
+  </form>
+
+  <hr>
+
+  <!-- 9. SEMÁNTICA -->
+  <h2>9. Etiquetas semánticas</h2>
+  <p>Describen el <em>significado</em> del contenido, no solo su apariencia. Mejoran accesibilidad y SEO.</p>
+
+  <ul>
+    <li><strong>&lt;header&gt;</strong> — encabezado del sitio o sección</li>
+    <li><strong>&lt;nav&gt;</strong> — menú de navegación</li>
+    <li><strong>&lt;main&gt;</strong> — contenido principal (solo uno por página)</li>
+    <li><strong>&lt;section&gt;</strong> — sección temática</li>
+    <li><strong>&lt;article&gt;</strong> — contenido independiente (blog post, noticia)</li>
+    <li><strong>&lt;aside&gt;</strong> — contenido secundario o sidebar</li>
+    <li><strong>&lt;footer&gt;</strong> — pie de página</li>
+    <li><strong>&lt;figure&gt;</strong> + <strong>&lt;figcaption&gt;</strong> — imagen con descripción</li>
+  </ul>
+
+  <hr>
+
+  <!-- 10. PADRE-HIJO -->
+  <h2>10. Relación Padre-Hijo (anidamiento)</h2>
+  <p>Las etiquetas se anidan unas dentro de otras. El elemento exterior es el <strong>padre</strong>, el interior es el <strong>hijo</strong>.</p>
+
+  <pre>
+    &lt;ul&gt;                        padre
+      &lt;li&gt;Elemento&lt;/li&gt;        hijo de ul
+      &lt;li&gt;                      hijo de ul, padre de a
+        &lt;a href="#"&gt;Enlace&lt;/a&gt; nieto de ul
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  </pre>
+
+  <p>Contenedores genéricos:</p>
+  <ul>
+    <li><strong>&lt;div&gt;</strong> — bloque, ocupa todo el ancho. Sirve para agrupar secciones.</li>
+    <li><strong>&lt;span&gt;</strong> — en línea, solo ocupa lo que necesita. Sirve para marcar fragmentos de texto.</li>
+  </ul>
+
+  <hr>
+
+  <p><em>Fin de la guía — HTML básico del minuto 0:00 al 1:56:45</em></p>
+
+</body>
+</html>
